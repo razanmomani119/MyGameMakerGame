@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"jumbsound",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.15632653,
+  "exportDir":"",
+  "name":"jumbsound",
+  "parent":{
+    "name":"treasurehunter",
+    "path":"treasurehunter.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"jumbsound.wav",
+  "volume":1.0,
+}
